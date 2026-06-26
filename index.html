@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="洪瑀伶的單頁電子名片與個人自我介紹網站">
+  <title>洪瑀伶 | 個人電子名片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-orb" aria-hidden="true"></div>
+
+  <header class="site-header" data-animate>
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">HY</span>
+      <span data-i18n="brand">洪瑀伶</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#story" data-i18n="navStory">事蹟</a>
+      <a href="#projects" data-i18n="navProjects">日常</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun" aria-hidden="true"></span>
+        <span class="moon" aria-hidden="true"></span>
+      </button>
+      <button class="pill-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" data-animate data-i18n="heroEyebrow">台北醫學大學學生 / 小說讀者 / 同人文創作者</p>
+        <h1 id="hero-title" data-animate>
+          <span data-i18n="heroName">洪瑀伶</span>
+          <span class="title-accent" data-i18n="heroRole">活潑地生活，也安靜地藏著故事。</span>
+        </h1>
+        <p class="hero-intro" data-animate data-i18n="heroIntro">
+          我是洪瑀伶，目前就讀台北醫學大學。平常喜歡看小說、寫同人文，也喜歡在籃球場上把腦袋放空。個性裡有明亮活潑的一面，也有一點神秘和只留給文字的安靜角落。
+        </p>
+        <div class="hero-actions" data-animate>
+          <a class="primary-btn magnetic" href="#contact" data-i18n="ctaContact">與我聯絡</a>
+          <a class="ghost-btn magnetic" href="#about" data-i18n="ctaWork">認識我</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-animate>
+        <div class="portrait-shell tilt-card">
+          <div class="portrait-art" role="img" aria-label="洪瑀伶的日系清新抽象肖像">
+            <div class="portrait-sun"></div>
+            <div class="portrait-face"></div>
+            <div class="portrait-hair"></div>
+            <div class="portrait-lens"></div>
+            <div class="portrait-ribbon"></div>
+          </div>
+          <div class="floating-note note-one">
+            <strong data-i18n="noteOneTitle">關鍵字</strong>
+            <span data-i18n="noteOneText">日系清新、文青、活潑、神秘</span>
+          </div>
+          <div class="floating-note note-two">
+            <strong>04</strong>
+            <span data-i18n="noteTwoText">個目前最像我的興趣</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-strip" aria-label="人物摘要" data-animate>
+      <div>
+        <span class="stat-number" data-count="1">0</span>
+        <p data-i18n="statYears">位北醫學生</p>
+      </div>
+      <div>
+        <span class="stat-number" data-count="2">0</span>
+        <p data-i18n="statTalks">種主要氣質：活潑與神秘</p>
+      </div>
+      <div>
+        <span class="stat-number" data-count="3">0</span>
+        <p data-i18n="statCities">個創作與休閒核心</p>
+      </div>
+      <div>
+        <span class="stat-number" data-count="100">0</span>
+        <p data-i18n="statAwards">分避免被說愚蠢或奇怪</p>
+      </div>
+    </section>
+
+    <section class="section split-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading" data-animate>
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 id="about-title" data-i18n="aboutTitle">像一本封面清爽、翻開卻藏著支線劇情的書。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-panel" data-animate>
+          <h3 data-i18n="aboutCardOneTitle">我的輪廓</h3>
+          <p data-i18n="aboutCardOneText">
+            我目前是台北醫學大學的學生。比起用一兩個形容詞把自己定義死，我更像是正在慢慢拼起來的人：有時很外向、很有反應，有時又會躲進故事裡，把想法整理成只有自己懂的文字。
+          </p>
+        </article>
+        <article class="glass-panel" data-animate>
+          <h3 data-i18n="aboutCardTwoTitle">興趣</h3>
+          <ul class="tag-list">
+            <li data-i18n="interestOne">看小說</li>
+            <li data-i18n="interestTwo">寫同人文</li>
+            <li data-i18n="interestThree">打籃球</li>
+            <li data-i18n="interestFour">角色與劇情想像</li>
+            <li data-i18n="interestFive">日系清新風格</li>
+          </ul>
+        </article>
+        <article class="glass-panel wide" data-animate>
+          <h3 data-i18n="aboutCardThreeTitle">個性筆記</h3>
+          <p data-i18n="aboutCardThreeText">
+            我希望別人感受到我是活潑但不吵、神秘但不疏離的人。我不太喜歡被說成愚蠢或奇怪，因為很多看似跳躍的想法，其實只是還沒有找到合適的表達方式。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="section-heading center" data-animate>
+        <p class="eyebrow" data-i18n="storyEyebrow">關於我 - 事蹟</p>
+        <h2 id="story-title" data-i18n="storyTitle">目前的我，正在收集會變成故事的日常。</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item" data-animate>
+          <span>Now</span>
+          <h3 data-i18n="storyOneTitle">台北醫學大學學生</h3>
+          <p data-i18n="storyOneText">在醫學大學的生活裡累積專業知識，也練習在忙碌中保留閱讀、創作與自我整理的空間。</p>
+        </article>
+        <article class="timeline-item" data-animate>
+          <span>Write</span>
+          <h3 data-i18n="storyTwoTitle">同人文與故事創作</h3>
+          <p data-i18n="storyTwoText">喜歡從角色關係、情緒縫隙與未說出口的台詞開始想像，把腦中的畫面慢慢寫成文字。</p>
+        </article>
+        <article class="timeline-item" data-animate>
+          <span>Read</span>
+          <h3 data-i18n="storyThreeTitle">小說閱讀</h3>
+          <p data-i18n="storyThreeText">小說是我充電和逃進另一個世界的方式，也讓我更敏感地觀察人、語氣和情節的轉折。</p>
+        </article>
+        <article class="timeline-item" data-animate>
+          <span>Move</span>
+          <h3 data-i18n="storyFourTitle">籃球場上的放電</h3>
+          <p data-i18n="storyFourText">打籃球讓我切換到更直接、更明亮的狀態，跑動、傳球、投籃，像把腦內雜訊整理乾淨。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading" data-animate>
+        <p class="eyebrow" data-i18n="projectsEyebrow">日常切片</p>
+        <h2 id="projects-title" data-i18n="projectsTitle">把興趣放在身上，慢慢長成自己的樣子。</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card tilt-card" data-animate>
+          <span class="project-index">01</span>
+          <h3 data-i18n="projectOneTitle">Novel Mood</h3>
+          <p data-i18n="projectOneText">喜歡沉進小說的氣氛裡，觀察人物怎麼說話、怎麼隱藏情緒，也從故事裡找到生活的另一種節奏。</p>
+        </article>
+        <article class="project-card tilt-card" data-animate>
+          <span class="project-index">02</span>
+          <h3 data-i18n="projectTwoTitle">Fanfic Desk</h3>
+          <p data-i18n="projectTwoText">寫同人文像是替喜歡的角色開一扇旁門，讓沒有被原作說完的情緒可以繼續發光。</p>
+        </article>
+        <article class="project-card tilt-card" data-animate>
+          <span class="project-index">03</span>
+          <h3 data-i18n="projectThreeTitle">Basketball Hour</h3>
+          <p data-i18n="projectThreeText">球場是另一種自我介紹：反應、默契、速度和一點勝負心，都比文字更誠實。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel" data-animate>
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+          <h2 id="contact-title" data-i18n="contactTitle">歡迎來到我的小小電子名片。</h2>
+          <p data-i18n="contactText">這裡先放展示用聯絡資訊，之後可以換成你的真實 Email、Instagram、Threads 或其他社群連結。</p>
+        </div>
+        <div class="contact-links" aria-label="聯絡方式">
+          <a class="contact-link magnetic" href="mailto:yuling@example.com">
+            <span>Email</span>
+            yuling@example.com
+          </a>
+          <a class="contact-link magnetic" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+            <span>Instagram</span>
+            @yuling.reads
+          </a>
+          <a class="contact-link magnetic" href="https://www.threads.net/" target="_blank" rel="noreferrer">
+            <span>Threads</span>
+            @mystery.yuling
+          </a>
+          <a class="contact-link magnetic" href="https://github.com/" target="_blank" rel="noreferrer">
+            <span>Portfolio</span>
+            yuling-card.example
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerText">© 2026 洪瑀伶。此網站為個人電子名片展示頁。</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
